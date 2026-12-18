@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">FamilyBridge</string>
+    <string name="welcome_title">FamBridge-এ স্বাগতম</string>
+    <string name="welcome_description">এই অ্যাপ আপনাকে আপনার পরিবারের সাথে যুক্ত রাখবে। ফোন ব্যবহারে অসুবিধা হলে চিন্তা নেই, তারা দূর থেকেই আপনাকে সাহায্য করতে পারবে।</string>
+    <string name="continue_button">চালিয়ে যান</string>
+    <string name="pairing_code_label">আপনার কোড</string>
+    <string name="pairing_code_instruction">সংযুক্ত হতে এই কোডটি পরিবারের সদস্যকে দিন</string>
+    <string name="emergency_call">জরুরি কল</string>
+    <string name="status_connected">সংযুক্ত আছে</string>
+    <string name="status_disconnected">সংযুক্ত নেই</string>
+    <string name="status_sharing_active">স্ক্রিন শেয়ারিং চালু আছে</string>
+    <string name="status_sharing_inactive">স্ক্রিন শেয়ারিং বন্ধ আছে</string>
+    <string name="permission_required_title">অনুমতি প্রয়োজন</string>
+    <string name="permission_required_description">পরিবারকে সাহায্য করতে দিতে FamBridge-এর এই অনুমতি প্রয়োজন।</string>
+    <string name="grant_permission">অনুমতি দিন</string>
+    <string name="settings">সেটিংস</string>
+    <string name="help">সাহায্য</string>
+    <string name="cancel">বাতিল</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+</resources>
