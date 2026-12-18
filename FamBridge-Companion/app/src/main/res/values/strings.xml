@@ -17,4 +17,6 @@
     <string name="help">Help</string>
     <string name="cancel">Cancel</string>
     <string name="retry">Retry</string>
+    <string name="pairing_waiting">Waiting for connection…</string>
+    <string name="pairing_code_title">Your Pairing Code</string>
 </resources>

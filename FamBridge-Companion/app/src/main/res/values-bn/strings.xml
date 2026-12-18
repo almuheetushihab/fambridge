@@ -17,4 +17,6 @@
     <string name="help">সাহায্য</string>
     <string name="cancel">বাতিল</string>
     <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="pairing_waiting">সংযোগের জন্য অপেক্ষা করা হচ্ছে…</string>
+    <string name="pairing_code_title">আপনার পেয়ারিং কোড</string>
 </resources>
