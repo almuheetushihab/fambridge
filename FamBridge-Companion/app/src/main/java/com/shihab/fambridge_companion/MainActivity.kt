@@ -16,6 +16,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.tooling.preview.Preview
+import com.shihab.fambridge_companion.navigation.FamBridgeNavGraph
 import com.shihab.fambridge_companion.ui.screens.welcome.WelcomeScreen
 import com.shihab.fambridge_companion.ui.theme.FamBridgeCompanionTheme
 
@@ -29,13 +30,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    val context = LocalContext.current
-                    WelcomeScreen(
-                        onContinueClick = {
-                            Log.d("FamBridge", "Continue button clicked - pairing screen coming soon")
-                            Toast.makeText(context, "Coming soon", Toast.LENGTH_SHORT).show()
-                        }
-                    )
+                    FamBridgeNavGraph()
                 }
             }
         }
