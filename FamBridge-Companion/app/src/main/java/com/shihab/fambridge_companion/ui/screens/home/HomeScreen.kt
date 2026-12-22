@@ -23,7 +23,6 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
@@ -33,12 +32,12 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ScreenShare
+import androidx.compose.material.icons.automirrored.rounded.StopScreenShare
 import androidx.compose.material.icons.rounded.Call
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.Emergency
 import androidx.compose.material.icons.rounded.FamilyRestroom
-import androidx.compose.material.icons.rounded.ScreenShare
-import androidx.compose.material.icons.rounded.StopScreenShare
 import androidx.compose.material.icons.rounded.VerifiedUser
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -84,19 +83,19 @@ private val PillShape = RoundedCornerShape(50)
 
 @Composable
 fun HomeScreen() {
-    var isSharingActive by remember { mutableStateOf(false) }
+    var isSharingActive by remember { mutableStateOf(value = false) }
     var pendingPhoneNumber by rememberSaveable { mutableStateOf<String?>(null) }
     val context = LocalContext.current
     val callPermissionDeniedMessage = stringResource(R.string.call_permission_denied)
     val callFailedMessage = stringResource(R.string.call_failed)
 
     val callPermissionLauncher = rememberLauncherForActivityResult(
-        contract = ActivityResultContracts.RequestPermission()
+        contract = ActivityResultContracts.RequestPermission(),
     ) { isGranted ->
         val numberToCall = pendingPhoneNumber
         pendingPhoneNumber = null
 
-        if (isGranted && numberToCall != null) {
+        if (isGranted && (numberToCall != null)) {
             placePhoneCall(
                 context = context,
                 phoneNumber = numberToCall,
@@ -160,8 +159,7 @@ fun HomeScreen() {
             ScreenSharingCard(
                 isDark = isDark,
                 isSharingActive = isSharingActive,
-                onToggleSharing = { isSharingActive = it }
-            )
+            ) { isSharingActive = it }
 
             Spacer(modifier = Modifier.height(Dimens.paddingXLarge))
 
@@ -515,16 +513,16 @@ private fun ScreenSharingCard(
                     .background(accentColor.copy(alpha = if (isDark) 0.26f else 0.14f))
                     .border(
                         width = 1.dp,
-                        color = accentColor.copy(alpha = 0.30f),
+                        color = accentColor.copy(alpha = if (isDark) 0.28f else 0.16f),
                         shape = RoundedCornerShape(16.dp)
                     ),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
                     imageVector = if (isSharingActive) {
-                        Icons.Rounded.ScreenShare
+                        Icons.AutoMirrored.Rounded.ScreenShare
                     } else {
-                        Icons.Rounded.StopScreenShare
+                        Icons.AutoMirrored.Rounded.StopScreenShare
                     },
                     contentDescription = null,
                     tint = accentTextColor,
@@ -579,7 +577,7 @@ private fun ScreenSharingCard(
                 .background(accentColor.copy(alpha = if (isDark) 0.18f else 0.10f))
                 .border(
                     width = 1.dp,
-                    color = accentColor.copy(alpha = 0.24f),
+                    color = accentColor.copy(alpha = if (isDark) 0.24f else 0.14f),
                     shape = RoundedCornerShape(16.dp)
                 )
                 .padding(horizontal = 14.dp, vertical = 12.dp),
@@ -694,15 +692,23 @@ private fun ContactButton(
                 onCallClick(phoneNumber)
             }
     ) {
-        // Subtle decorative glass glow inside the top-right corner
-        Box(
-            modifier = Modifier
-                .size(if (isEmergency) 130.dp else 96.dp)
-                .align(Alignment.TopEnd)
-                .offset(x = 28.dp, y = (-32).dp)
-                .clip(CircleShape)
-                .background(Color.White.copy(alpha = 0.16f))
-        )
+        // Subtle radial glass sheen that never affects the card's measured size
+        Canvas(modifier = Modifier.matchParentSize()) {
+            val sheenCenter = Offset(x = size.width * 0.88f, y = size.height * 0.08f)
+            val sheenRadius = if (isEmergency) size.width * 0.42f else size.width * 0.72f
+            drawCircle(
+                brush = Brush.radialGradient(
+                    colors = listOf(
+                        Color.White.copy(alpha = 0.28f),
+                        Color.Transparent
+                    ),
+                    center = sheenCenter,
+                    radius = sheenRadius
+                ),
+                center = sheenCenter,
+                radius = sheenRadius
+            )
+        }
 
         if (isEmergency) {
             // Prominent horizontal hero card for Emergency
