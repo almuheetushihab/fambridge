@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -24,17 +23,19 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import com.shihab.fambridge_controller.R
+import com.shihab.fambridge_controller.ui.components.PrimaryActionButton
 import com.shihab.fambridge_controller.ui.theme.Dimens
 import com.shihab.fambridge_controller.ui.theme.FamBridgeControllerTheme
 
 @Composable
 fun PairingScreen(
-    onConnectClick: (String) -> Unit
+    modifier: Modifier = Modifier,
+    onConnectClick: (String) -> Unit = {},
 ) {
     var code by remember { mutableStateOf("") }
 
     Column(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxSize()
             .padding(Dimens.paddingLarge),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -52,7 +53,7 @@ fun PairingScreen(
         OutlinedTextField(
             value = code,
             onValueChange = { newValue ->
-                if (newValue.length <= 6 && newValue.all { it.isDigit() }) {
+                if ((newValue.length <= 6) && newValue.all { it.isDigit() }) {
                     code = newValue
                 }
             },
@@ -69,18 +70,11 @@ fun PairingScreen(
 
         Spacer(modifier = Modifier.height(Dimens.paddingXLarge))
 
-        Button(
+        PrimaryActionButton(
+            text = stringResource(R.string.connect_button),
             onClick = { onConnectClick(code) },
-            enabled = code.length == 6,
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(Dimens.buttonHeightLarge)
-        ) {
-            Text(
-                text = stringResource(R.string.connect_button),
-                style = MaterialTheme.typography.labelLarge
-            )
-        }
+            enabled = code.length == 6
+        )
     }
 }
 
@@ -88,6 +82,6 @@ fun PairingScreen(
 @Composable
 fun PairingScreenPreview() {
     FamBridgeControllerTheme {
-        PairingScreen(onConnectClick = {})
+        PairingScreen()
     }
 }

@@ -13,6 +13,15 @@ object Dimens {
 
     val iconSizeLarge = 40.dp
     val iconSizeMedium = 28.dp
+    val statusIndicatorSize = 16.dp
+    val progressIndicatorSize = 24.dp
+    val progressIndicatorStrokeWidth = 2.dp
+
+    val placeholderTitleWidth = 140.dp
+    val placeholderTitleHeight = 28.dp
+    val placeholderSubtitleHeight = 20.dp
+    const val placeholderSubtitleSecondLineFraction = 0.7f
+    val placeholderCornerRadius = 8.dp
 
     val cornerRadius = 16.dp
 }

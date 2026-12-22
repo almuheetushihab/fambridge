@@ -5,6 +5,13 @@
     <string name="connect_button">সংযুক্ত করুন</string>
     <string name="dashboard_title">সংযুক্ত হয়েছে</string>
     <string name="dashboard_subtitle">আপনি এখন আপনার পরিবারের সদস্যের ডিভাইসের সাথে সংযুক্ত আছেন</string>
+    <string name="dashboard_title_disconnected">সংযোগ বিচ্ছিন্ন</string>
+    <string name="dashboard_subtitle_disconnected">শুরু করতে আপনার পরিবারের সদস্যের ডিভাইসের সাথে সংযুক্ত হন</string>
     <string name="view_screen_button">স্ক্রিন দেখুন</string>
     <string name="disconnect_button">সংযোগ বিচ্ছিন্ন করুন</string>
+    <string name="connection_status_connected_cd">সংযোগের অবস্থা: সংযুক্ত</string>
+    <string name="connection_status_disconnected_cd">সংযোগের অবস্থা: বিচ্ছিন্ন</string>
+    <string name="dashboard_loading_cd">ড্যাশবোর্ড লোড হচ্ছে</string>
+    <string name="loading_placeholder_cd">কন্টেন্ট লোড হচ্ছে</string>
+    <string name="action_loading_cd">কার্যক্রম চলছে</string>
 </resources>
