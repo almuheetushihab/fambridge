@@ -27,4 +27,6 @@
     <string name="contact_son">ছেলে</string>
     <string name="contact_daughter">মেয়ে</string>
     <string name="contact_emergency">জরুরি</string>
+    <string name="call_permission_denied">কল করার জন্য ফোন কলের অনুমতি প্রয়োজন।</string>
+    <string name="call_failed">এই ডিভাইসে কল করা যাচ্ছে না।</string>
 </resources>
