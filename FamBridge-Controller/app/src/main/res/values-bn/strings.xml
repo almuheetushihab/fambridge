@@ -3,4 +3,8 @@
     <string name="enter_pairing_code">আপনার পরিবারের সদস্যের ফোনের কোডটি লিখুন</string>
     <string name="pairing_code_label">৬-সংখ্যার কোড</string>
     <string name="connect_button">সংযুক্ত করুন</string>
+    <string name="dashboard_title">সংযুক্ত হয়েছে</string>
+    <string name="dashboard_subtitle">আপনি এখন আপনার পরিবারের সদস্যের ডিভাইসের সাথে সংযুক্ত আছেন</string>
+    <string name="view_screen_button">স্ক্রিন দেখুন</string>
+    <string name="disconnect_button">সংযোগ বিচ্ছিন্ন করুন</string>
 </resources>
