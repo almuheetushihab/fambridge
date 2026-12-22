@@ -27,6 +27,25 @@
     <string name="contact_son">ছেলে</string>
     <string name="contact_daughter">মেয়ে</string>
     <string name="contact_emergency">জরুরি</string>
+    <string name="contact_son_phone_placeholder">+8801700000000</string>
+    <string name="contact_daughter_phone_placeholder">+8801800000000</string>
+    <string name="contact_emergency_phone">999</string>
+    <string name="app_initials">FB</string>
+    <string name="pairing_code_placeholder">------</string>
     <string name="call_permission_denied">কল করার জন্য ফোন কলের অনুমতি প্রয়োজন।</string>
     <string name="call_failed">এই ডিভাইসে কল করা যাচ্ছে না।</string>
+    <string name="cd_verified_family_badge">যাচাইকৃত পরিবার সহায়ক ব্যাজ</string>
+    <string name="cd_family_emblem">পরিবার সংযোগ প্রতীক</string>
+    <string name="cd_screen_sharing_active">স্ক্রিন শেয়ারিং চালু আছে</string>
+    <string name="cd_screen_sharing_inactive">স্ক্রিন শেয়ারিং বন্ধ আছে</string>
+    <string name="cd_screen_sharing_toggle">পরিবারের সাথে স্ক্রিন শেয়ারিং চালু বা বন্ধ করুন</string>
+    <string name="cd_quick_call_icon">দ্রুত কল বিভাগ</string>
+    <string name="cd_call_action_arrow">জরুরি কল করুন</string>
+    <string name="cd_call_contact">%1$s-কে %2$s নম্বরে কল করুন</string>
+    <string name="cd_call_emergency_contact">জরুরি কল %1$s %2$s নম্বরে</string>
+    <string name="cd_loading_placeholder">লোড হচ্ছে</string>
+    <string name="cd_home_loading">হোম স্ক্রিন লোড হচ্ছে</string>
+    <string name="cd_pairing_code_loading">পেয়ারিং কোড লোড হচ্ছে</string>
+    <string name="cd_pairing_progress">পরিবারের সংযোগের জন্য অপেক্ষা করা হচ্ছে</string>
+    <string name="cd_app_logo">FamBridge লোগো</string>
 </resources>

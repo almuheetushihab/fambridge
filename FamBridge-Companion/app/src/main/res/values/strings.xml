@@ -27,6 +27,25 @@
     <string name="contact_son">Son</string>
     <string name="contact_daughter">Daughter</string>
     <string name="contact_emergency">Emergency</string>
+    <string name="contact_son_phone_placeholder">+8801700000000</string>
+    <string name="contact_daughter_phone_placeholder">+8801800000000</string>
+    <string name="contact_emergency_phone">999</string>
+    <string name="app_initials">FB</string>
+    <string name="pairing_code_placeholder">------</string>
     <string name="call_permission_denied">Call permission is needed to make calls.</string>
     <string name="call_failed">Unable to place the call on this device.</string>
+    <string name="cd_verified_family_badge">Verified family companion badge</string>
+    <string name="cd_family_emblem">Family connection emblem</string>
+    <string name="cd_screen_sharing_active">Screen sharing is turned on</string>
+    <string name="cd_screen_sharing_inactive">Screen sharing is turned off</string>
+    <string name="cd_screen_sharing_toggle">Toggle screen sharing with family</string>
+    <string name="cd_quick_call_icon">Quick call section</string>
+    <string name="cd_call_action_arrow">Place emergency call</string>
+    <string name="cd_call_contact">Call %1$s at %2$s</string>
+    <string name="cd_call_emergency_contact">Emergency call %1$s at %2$s</string>
+    <string name="cd_loading_placeholder">Loading content</string>
+    <string name="cd_home_loading">Loading home screen</string>
+    <string name="cd_pairing_code_loading">Loading pairing code</string>
+    <string name="cd_pairing_progress">Waiting for family connection</string>
+    <string name="cd_app_logo">FamBridge logo</string>
 </resources>

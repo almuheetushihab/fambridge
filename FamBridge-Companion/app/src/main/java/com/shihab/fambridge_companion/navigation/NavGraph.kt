@@ -1,7 +1,7 @@
 package com.shihab.fambridge_companion.navigation
 
-
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -18,17 +18,19 @@ object Routes {
 
 @Composable
 fun FamBridgeNavGraph(
-    navController: NavHostController = rememberNavController()
+    modifier: Modifier = Modifier,
+    navController: NavHostController = rememberNavController(),
 ) {
     NavHost(
         navController = navController,
-        startDestination = Routes.WELCOME
+        startDestination = Routes.WELCOME,
+        modifier = modifier,
     ) {
         composable(Routes.WELCOME) {
             WelcomeScreen(
                 onContinueClick = {
                     navController.navigate(Routes.PAIRING)
-                }
+                },
             )
         }
         composable(Routes.PAIRING) {
@@ -37,7 +39,7 @@ fun FamBridgeNavGraph(
                     navController.navigate(Routes.HOME) {
                         popUpTo(Routes.PAIRING) { inclusive = true }
                     }
-                }
+                },
             )
         }
         composable(Routes.HOME) {
