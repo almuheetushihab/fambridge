@@ -19,4 +19,12 @@
     <string name="retry">আবার চেষ্টা করুন</string>
     <string name="pairing_waiting">সংযোগের জন্য অপেক্ষা করা হচ্ছে…</string>
     <string name="pairing_code_title">আপনার পেয়ারিং কোড</string>
+    <string name="home_title">নমস্কার!</string>
+    <string name="sharing_toggle_label">পরিবারের সাথে স্ক্রিন শেয়ার করুন</string>
+    <string name="status_waiting">আপনার পরিবারের সংযোগের অপেক্ষায়…</string>
+    <string name="status_active">আপনার পরিবার এখন আপনার স্ক্রিন দেখতে পাচ্ছে</string>
+    <string name="emergency_contacts_title">দ্রুত কল</string>
+    <string name="contact_son">ছেলে</string>
+    <string name="contact_daughter">মেয়ে</string>
+    <string name="contact_emergency">জরুরি</string>
 </resources>

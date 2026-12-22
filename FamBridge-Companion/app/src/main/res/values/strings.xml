@@ -19,4 +19,12 @@
     <string name="retry">Retry</string>
     <string name="pairing_waiting">Waiting for connection…</string>
     <string name="pairing_code_title">Your Pairing Code</string>
+    <string name="home_title">Hi there!</string>
+    <string name="sharing_toggle_label">Share my screen with family</string>
+    <string name="status_waiting">Waiting for your family to connect…</string>
+    <string name="status_active">Your family can now see your screen</string>
+    <string name="emergency_contacts_title">Quick Call</string>
+    <string name="contact_son">Son</string>
+    <string name="contact_daughter">Daughter</string>
+    <string name="contact_emergency">Emergency</string>
 </resources>
