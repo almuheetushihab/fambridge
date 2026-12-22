@@ -12,6 +12,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import com.shihab.fambridge_controller.navigation.FamBridgeControllerNavGraph
 import com.shihab.fambridge_controller.ui.screens.pairing.PairingScreen
 import com.shihab.fambridge_controller.ui.theme.FamBridgeControllerTheme
 
@@ -25,21 +26,9 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    AppRoot()
+                    FamBridgeControllerNavGraph()
                 }
             }
         }
     }
-}
-
-@Composable
-fun AppRoot() {
-    val context = LocalContext.current
-
-    PairingScreen(
-        onConnectClick = { code ->
-            Log.d("FamBridge", "Connect clicked with code: $code")
-            Toast.makeText(context, "Connecting with code: $code", Toast.LENGTH_SHORT).show()
-        }
-    )
 }
