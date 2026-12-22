@@ -16,6 +16,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -29,11 +30,18 @@ import androidx.compose.ui.unit.sp
 import com.shihab.fambridge_companion.R
 import com.shihab.fambridge_companion.ui.theme.Dimens
 import com.shihab.fambridge_companion.ui.theme.FamBridgeCompanionTheme
-import kotlin.random.Random
+import kotlinx.coroutines.delay
+import kotlin.time.Duration.Companion.milliseconds
 
 @Composable
-fun PairingScreen() {
+fun PairingScreen(
+    onConnected: () -> Unit
+) {
     val pairingCode = remember { generateDummyCode() }
+    LaunchedEffect(Unit) {
+        delay(3000.milliseconds)
+        onConnected()
+    }
 
     Column(
         modifier = Modifier
@@ -51,7 +59,6 @@ fun PairingScreen() {
 
         Spacer(modifier = Modifier.height(Dimens.paddingLarge))
 
-        // Code box
         Box(
             modifier = Modifier
                 .clip(RoundedCornerShape(Dimens.cornerRadius))
@@ -69,18 +76,13 @@ fun PairingScreen() {
 
         Spacer(modifier = Modifier.height(Dimens.paddingXLarge))
 
-        // Waiting indicator
-        Row(
-            verticalAlignment = Alignment.CenterVertically
-        ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
             CircularProgressIndicator(
                 modifier = Modifier.size(20.dp),
                 strokeWidth = 2.dp,
                 color = MaterialTheme.colorScheme.primary
             )
-
             Spacer(modifier = Modifier.width(Dimens.paddingMedium))
-
             Text(
                 text = stringResource(R.string.pairing_waiting),
                 style = MaterialTheme.typography.bodyLarge,
@@ -98,6 +100,6 @@ private fun generateDummyCode(): String {
 @Composable
 fun PairingScreenPreview() {
     FamBridgeCompanionTheme {
-        PairingScreen()
+        PairingScreen(onConnected = {})
     }
 }
