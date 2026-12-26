@@ -1,0 +1,14 @@
+<svg width="432" height="432" viewBox="0 0 432 432" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DFF3EC"/>
+    </linearGradient>
+  </defs>
+  <!-- broadcast / remote signal rings -->
+  <circle cx="216" cy="252" r="26" fill="url(#dotGrad)"/>
+  <path d="M 170 252 A 46 46 0 0 1 262 252" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M 140 252 A 76 76 0 0 1 292 252" stroke="#9FE1CB" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 110 252 A 106 106 0 0 1 322 252" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.55"/>
+  <rect x="186" y="300" width="60" height="10" rx="5" fill="#FFFFFF" opacity="0.9"/>
+</svg>
